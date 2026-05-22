@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+dist/
+cdk.out/
+
+# Secrets and local config
+.env.local
+cognito_config.json
+
+# AgentCore CLI state and caches
+AgentCoreProject/agentcore/.cli/
+AgentCoreProject/agentcore/.cache/
+
+# Lambda zip artifacts
+lambda_functions/**/*.zip
+
+# IDE
+.vscode/

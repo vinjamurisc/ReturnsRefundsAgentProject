@@ -1,0 +1,44 @@
+[
+  {
+    "name": "order_lookup",
+    "description": "Query all orders for a given customer_id from DynamoDB. Returns a list of orders including order ID, product ID, purchase date, and status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "customer_id": {
+          "type": "string",
+          "description": "The customer ID to look up orders for, e.g. C-01"
+        }
+      },
+      "required": ["customer_id"]
+    }
+  },
+  {
+    "name": "user_lookup",
+    "description": "Retrieve a single customer record by customer_id. Returns the customer's name, country, and contact email.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "customer_id": {
+          "type": "string",
+          "description": "The customer ID to retrieve, e.g. C-01"
+        }
+      },
+      "required": ["customer_id"]
+    }
+  },
+  {
+    "name": "product_lookup",
+    "description": "Retrieve a single product record by product_id. Returns the product name, brand, and category.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "product_id": {
+          "type": "string",
+          "description": "The product ID to retrieve, e.g. P-001"
+        }
+      },
+      "required": ["product_id"]
+    }
+  }
+]

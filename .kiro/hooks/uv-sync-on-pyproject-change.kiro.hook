@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "UV Sync on pyproject.toml Change",
+  "description": "When pyproject.toml is edited, automatically runs 'uv sync' to install new or updated dependencies.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "**/pyproject.toml"
+    ]
+  },
+  "then": {
+    "type": "runShellCommand",
+    "command": "cd AgentCoreProject/app/CustomerAssistantAgent && uv sync"
+  }
+}

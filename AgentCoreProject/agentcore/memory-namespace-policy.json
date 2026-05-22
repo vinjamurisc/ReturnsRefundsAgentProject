@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "MemoryNamespacePathFix",
+      "Effect": "Allow",
+      "Action": [
+        "bedrock-agentcore:RetrieveMemoryRecords",
+        "bedrock-agentcore:CreateEvent",
+        "bedrock-agentcore:GetEvent",
+        "bedrock-agentcore:ListEvents",
+        "bedrock-agentcore:BatchCreateMemoryRecords",
+        "bedrock-agentcore:BatchUpdateMemoryRecords",
+        "bedrock-agentcore:BatchDeleteMemoryRecords"
+      ],
+      "Resource": "arn:aws:bedrock-agentcore:us-west-2:652382343597:memory/AgentCoreProject_CustomerAssistantMemory-YaquSqHgVm",
+      "Condition": {
+        "StringLike": {
+          "bedrock-agentcore:namespacePath": "/users/*/preferences"
+        }
+      }
+    }
+  ]
+}

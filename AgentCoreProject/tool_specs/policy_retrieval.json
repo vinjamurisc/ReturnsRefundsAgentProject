@@ -1,0 +1,20 @@
+[
+  {
+    "name": "policy_retrieval",
+    "description": "Retrieve return policy excerpts from the Bedrock Knowledge Base for a given natural-language query. Returns ranked policy text chunks with source and relevance score.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "Natural-language query describing the policy to look up, e.g. 'electronics return policy US'"
+        },
+        "num_results": {
+          "type": "integer",
+          "description": "Number of policy chunks to return (default 5)"
+        }
+      },
+      "required": ["query"]
+    }
+  }
+]
